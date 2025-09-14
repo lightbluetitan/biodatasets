@@ -1,0 +1,30 @@
+Package: DSCUNIDataSets
+Type: Package
+Title: A Comprehensive Collection of University and Engineering Datasets
+Version: 0.1.0
+Maintainer: Renzo Caceres Rossi <arenzocaceresrossi@gmail.com>
+Description: Offers a curated collection of datasets focused on university and engineering research,
+    covering mechanical engineering experiments and clustering studies.
+    Designed for researchers, analysts, and data scientists, the package includes datasets such as
+    'mechIng' (mechanical engineering dataset for ordered isotonic regression) and 'bolts' (results
+    from an experiment on the effects of machine adjustments on time to count bolts).
+    It aims to facilitate advanced research, statistical analysis, and methodological teaching in
+    engineering and applied sciences.
+License: GPL-3
+URL: https://github.com/lightbluetitan/dscclubuni001, https://lightbluetitan.github.io/dscclubuni001/
+BugReports: https://github.com/lightbluetitan/dscclubuni001/issues
+Encoding: UTF-8
+LazyData: true
+Suggests:
+    ggplot2,
+    dplyr,
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+Authors@R: person(given = c("Renzo", "Caceres"),
+                  family = "Rossi",
+                  role = c("aut", "cre"),
+                  email = "arenzocaceresrossi@gmail.com")
+RoxygenNote: 7.3.2
+Config/testthat/edition: 3
+VignetteBuilder: knitr

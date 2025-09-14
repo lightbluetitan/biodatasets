@@ -1,0 +1,86 @@
+---
+title: "DSCUNIDataSets: A Comprehensive Collection of University and Engineering Datasets"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{DSCUNIDataSets: A Comprehensive Collection of University and Engineering Datasets}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(DSCUNIDataSets)
+library(ggplot2)
+library(dplyr)
+```
+
+# Introduction
+
+The `DSCUNIDataSets` package offers a rich and diverse collection of datasets focused on **university and engineering research**. It includes data from areas such as **mechanical engineering experiments, clustering studies, and applied sciences**.
+
+The package contains a wide variety of data types, including **experimental, methodological, and applied datasets**. These datasets encompass **mechanical engineering experiments for ordered isotonic regression, results from machine adjustment studies, and university-level research data** designed to support advanced analysis, statistical modeling, and teaching.
+
+## Dataset Suffixes
+
+Each dataset in the `DSCUNIDataSets` package uses a `suffix` to denote the type of R object:
+
+- `_df`: A data frame
+
+- `_tbl_df`: A tibble
+
+## Example Datasets
+
+Below are selected example datasets included in the `DSCUNIDataSets` package:
+
+- `meching_df`: Mechanical Engineering Dataset for Ordered Isotonic Regression.
+
+- `bolts_df`: Machine Adjustment Experiment on Bolt Counting Time.
+
+- `math_college_tbl_df`: Engineering Placements Prediction Dataset.
+
+## Data Visualization with DSCUNIDataSets Data
+
+### Machine Adjustment Experiment on Bolt Counting Time
+
+```{r bolts-subcortical-plot, fig.width=6, fig.height=4, out.width="100%"}
+
+# Convert TIMEReal to numeric
+bolts_df <- bolts_df %>%
+  mutate(
+    TIMEReal_num = as.numeric(as.character(TIMEReal)),
+    SPEED2Integer = as.factor(SPEED2Integer) # ensure factor
+  )
+
+# Compute average time per speed level
+summary_data <- bolts_df %>%
+  group_by(SPEED2Integer) %>%
+  summarise(mean_time = mean(TIMEReal_num, na.rm = TRUE))
+
+# Plot
+ggplot(summary_data, aes(x = SPEED2Integer, y = mean_time, fill = SPEED2Integer)) +
+  geom_col() +
+  labs(
+    title = "Average Time by Machine Speed",
+    x = "Machine Speed (SPEED2Integer)",
+    y = "Average TIMEReal"
+  ) +
+  theme_minimal() +
+  guides(fill = "none")
+
+
+```
+
+## Conclusion
+
+The `DSCUNIDataSets` package provides a valuable and curated collection of datasets designed for **university-level research and engineering applications**. By including data from **mechanical engineering experiments, clustering studies, and applied sciences**, the package enables users to explore diverse analytical techniques and methodological approaches.
+
+These datasets support **statistical modeling, experimental analysis, and educational use**, making them suitable for both research and teaching environments. With its structured format and clear documentation, `DSCUNIDataSets` helps researchers, analysts, and students efficiently access and apply real-world engineering and academic data for advanced exploration and practical insights.
+
+<div class="tocify-extend-page" data-unique="tocify-extend-page" style="height: 0;"></div>
+
