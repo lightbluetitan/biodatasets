@@ -7,7 +7,7 @@
 \title{DSCUNIDataSets: A Comprehensive Collection of University and Engineering Datasets}
 \description{
 {
-This package offers a curated collection of datasets focused on university and engineering research, covering mechanical engineering experiments and clustering studies.Designed for researchers, analysts, and data scientists.
+This package offers a curated collection of datasets focused on university and engineering research, covering mechanical engineering experiments and clustering studies.Designed for researchers, analysts.
 }
 }
 \details{

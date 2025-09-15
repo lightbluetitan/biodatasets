@@ -7,9 +7,7 @@ This package, `DSCUNIDataSets`, includes datasets sourced from various R package
 - **meching_df**: 
   Originally mechIng  from the OrdMonReg 1.0.3  package, licensed under GPL (>= 2) . The dataset name has been changed to 'meching_df' to indicate that this dataset is a data frame object.
 
-- **bolts_df**: 
-  Originally bolts from the Clustering 1.7.10 package, licensed under GPL (>= 2). The dataset name has been changed to 'bolts_df' to indicate that this dataset is a data frame object.
-   
+
 
  
 ## License

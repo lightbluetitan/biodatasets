@@ -72,35 +72,3 @@ load("data/bolts_df.rda")
 NULL
 
 
-#' Engineering Placements Prediction Dataset
-#'
-#' This dataset, \code{math_college_tbl_df}, is a tibble containing information used to
-#' predict final-year engineering college placements. It includes demographic details,
-#' academic performance, internships, hostel accommodation, and placement outcomes.
-#' The dataset consists of 2,966 observations and 8 variables.
-#'
-#' The dataset name has been kept as \code{math_college_tbl_df} to avoid confusion with other datasets
-#' in the R ecosystem. This naming convention helps distinguish this dataset as part of the
-#' DSCUniDataSets package and assists users in identifying its specific characteristics.
-#' The suffix \code{tbl_df} indicates that the dataset is a tibble data frame. The original content has not been
-#' modified in any way, and all values, including \code{NA}, are preserved exactly as provided.
-#'
-#' @name math_college_tbl_df
-#' @format A tibble with 2,966 observations and 8 variables:
-#' \describe{
-#'   \item{Age}{Age of the student (numeric)}
-#'   \item{Gender}{Gender of the student (character)}
-#'   \item{Stream}{Engineering stream/major (character)}
-#'   \item{Internships}{Number of internships completed (numeric)}
-#'   \item{CGPA}{Cumulative Grade Point Average (numeric)}
-#'   \item{Hostel}{Hostel residency status (numeric indicator)}
-#'   \item{HistoryOfBacklogs}{Number of academic backlogs (numeric)}
-#'   \item{PlacedOrNot}{Placement status (numeric indicator: 1 = placed, 0 = not placed)}
-#' }
-#' @source Data taken from Kaggle: \url{https://www.kaggle.com/datasets/tejashvi14/engineering-placements-prediction}
-#' @usage data(math_college_tbl_df)
-#' @export
-load("data/math_college_tbl_df.rda")
-NULL
-
-
